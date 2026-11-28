@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-27T19:27:33.827Z",
- "through": "2027-01-11",
+ "generated": "2026-11-28T18:13:56.464Z",
+ "through": "2027-01-12",
  "sources": {
   "og": {
    "ok": true,
-   "count": 193
+   "count": 196
   },
   "cmu": {
    "ok": true,
@@ -13,18 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-11-23",
-   "all",
-   "No School (Thanksgiving Break)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6efd76c1-7b6b-48f7-a54d-ee6aa74022af"
-  ],
   [
    "2026-11-30",
    "17:00",
@@ -711,18 +699,6 @@
   ],
   [
    "2026-12-08",
-   "17:30",
-   "at Hogan Preparatory Academy High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/823ffb80-f9f9-4f1b-8db5-e25c40896e6b"
-  ],
-  [
-   "2026-12-08",
    "",
    "at Lafayette Co High (tournament)",
    "sports",
@@ -964,6 +940,18 @@
   [
    "2026-12-10",
    "",
+   "at Lafayette Co High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b0399220-4fbd-4f6d-99f8-2deb847a5cac"
+  ],
+  [
+   "2026-12-10",
+   "",
    "at Richmond High School (tournament)",
    "sports",
    "hs",
@@ -979,11 +967,11 @@
    "at Lafayette Co High (tournament)",
    "sports",
    "hs",
-   "Basketball · Girls varsity",
+   "Basketball · Boys varsity",
    "A",
    "Lafayette Co High",
    "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b0399220-4fbd-4f6d-99f8-2deb847a5cac"
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0761a846-2080-4866-9672-f2db50bffbc1"
   ],
   [
    "2026-12-11",
@@ -1096,6 +1084,18 @@
   [
    "2026-12-12",
    "",
+   "at Lafayette Co High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
+  ],
+  [
+   "2026-12-12",
+   "",
    "at LSN tournament (tournament)",
    "sports",
    "hs",
@@ -1116,18 +1116,6 @@
    "Lafayette Co High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/a9f89e56-c236-400b-a352-4d7ac184a178"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
   ],
   [
    "2026-12-12",
@@ -2328,6 +2316,54 @@
    "Pleasant Hill High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/c9c23aed-87aa-4224-a326-55d4948cddc4"
+  ],
+  [
+   "2027-01-12",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a749fbb6-1847-4ad9-b93f-1df04070f876"
+  ],
+  [
+   "2027-01-12",
+   "16:00",
+   "Special Olympics Basketball Practice",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ce13d726-eae1-4111-8a9e-a9b3b9af1da0"
+  ],
+  [
+   "2027-01-12",
+   "",
+   "at Pleasant Hill Tourmament",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/622822ab-0a81-47bc-be8e-2cb26634d315"
+  ],
+  [
+   "2027-01-12",
+   "",
+   "at Pleasant Hill High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/38f86b7c-e540-49e9-8d84-d95f4f56dedd"
   ],
   [
    "2027-02-15",
