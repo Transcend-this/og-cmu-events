@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29T18:41:31.904Z",
- "through": "2027-01-13",
+ "generated": "2026-11-30T23:23:20.163Z",
+ "through": "2027-01-14",
  "sources": {
   "og": {
    "ok": true,
-   "count": 203
+   "count": 212
   },
   "cmu": {
    "ok": true,
@@ -156,6 +156,18 @@
    "Performing Arts Center",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/0b0e07e3-995b-4cc1-96f0-fa9fa3d265a2"
+  ],
+  [
+   "2026-12-02",
+   "14:45",
+   "Signing Ceremony",
+   "school",
+   "hs",
+   "High school",
+   "",
+   "Performing Arts Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0ed59b7a-1a9d-4574-8d67-ac0ee919e092"
   ],
   [
    "2026-12-02",
@@ -400,24 +412,24 @@
   [
    "2026-12-04",
    "16:30",
-   "vs MOBERLY SR. HIGH",
+   "at MOBERLY SR. HIGH",
    "sports",
    "hs",
    "Basketball · Boys C team",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
+   "A",
+   "Moberly Sr. High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/47797720-fc80-498e-8a98-d085f47fa017"
   ],
   [
    "2026-12-04",
    "17:30",
-   "vs MOBERLY SR. HIGH",
+   "at MOBERLY SR. HIGH",
    "sports",
    "hs",
    "Basketball · Boys JV",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
+   "A",
+   "Moberly Sr. High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/9d92a2ea-aabb-419e-b8a7-bf6a48d5ed4a"
   ],
@@ -436,12 +448,12 @@
   [
    "2026-12-04",
    "19:00",
-   "vs MOBERLY SR. HIGH",
+   "at MOBERLY SR. HIGH",
    "sports",
    "hs",
    "Basketball · Boys varsity",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
+   "A",
+   "Moberly Sr. High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/fb7b20ab-a8b5-4f55-b3f5-6c992df72e51"
   ],
@@ -540,6 +552,18 @@
    "Excelsior Springs High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/36dccc13-5085-4e16-bc75-eae4bff05fc0"
+  ],
+  [
+   "2026-12-07",
+   "16:30",
+   "at Richmond High School (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "A",
+   "Richmond High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5348ced6-7913-4c73-b86d-889a7b638d81"
   ],
   [
    "2026-12-07",
@@ -698,30 +722,6 @@
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/2945f6fc-27ba-4e33-a619-1e327dfa8fbc"
   ],
   [
-   "2026-12-08",
-   "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e31032ea-7582-4842-bd8f-60b3c590ebbb"
-  ],
-  [
-   "2026-12-08",
-   "",
-   "at Richmond High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5348ced6-7913-4c73-b86d-889a7b638d81"
-  ],
-  [
    "2026-12-09",
    "09:00",
    "Elementary music practice",
@@ -843,6 +843,18 @@
   ],
   [
    "2026-12-09",
+   "17:30",
+   "at Richmond High School (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "A",
+   "Richmond High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c369f708-0ac7-49f8-bc66-acbe0fb234d9"
+  ],
+  [
+   "2026-12-09",
    "",
    "at Lafayette Co High (tournament)",
    "sports",
@@ -940,18 +952,6 @@
   [
    "2026-12-10",
    "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b0399220-4fbd-4f6d-99f8-2deb847a5cac"
-  ],
-  [
-   "2026-12-10",
-   "",
    "at Richmond High School (tournament)",
    "sports",
    "hs",
@@ -959,7 +959,7 @@
    "A",
    "Richmond High School",
    "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c369f708-0ac7-49f8-bc66-acbe0fb234d9"
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d2e5719f-a114-4bba-a6a7-d448a3e87c24"
   ],
   [
    "2026-12-10",
@@ -1059,6 +1059,18 @@
   ],
   [
    "2026-12-12",
+   "08:30",
+   "Santa Classic Basketball Tournament",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/608c8f6e-cf6e-4108-a6ad-a35bf5055984"
+  ],
+  [
+   "2026-12-12",
    "09:00",
    "at Belton High School (tournament)",
    "sports",
@@ -1084,18 +1096,6 @@
   [
    "2026-12-12",
    "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
-  ],
-  [
-   "2026-12-12",
-   "",
    "at LSN tournament (tournament)",
    "sports",
    "hs",
@@ -1116,6 +1116,18 @@
    "Lafayette Co High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/a9f89e56-c236-400b-a352-4d7ac184a178"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "at Lafayette Co High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
   ],
   [
    "2026-12-12",
@@ -1815,6 +1827,18 @@
   ],
   [
    "2027-01-05",
+   "15:00",
+   "Special Olympics Bball Practice",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c5d00a32-8b1f-403d-a2e0-86b9dba4aa96"
+  ],
+  [
+   "2027-01-05",
    "16:00",
    "at MRVC Girls Dual Tourn (tournament)",
    "sports",
@@ -2164,12 +2188,12 @@
   [
    "2027-01-08",
    "17:30",
-   "vs Warrensburg High School",
+   "Canceled: (warrensburg high school (h))",
    "sports",
    "hs",
    "Basketball · Boys C team",
-   "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "",
+   "Oak Grove High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/95b3d44c-eb6a-4b70-aece-38f9b68d1dbc"
   ],
@@ -2196,6 +2220,18 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/e1f892ff-8f77-481a-8a55-9360116df1de"
+  ],
+  [
+   "2027-01-09",
+   "07:15",
+   "State Bowling Tournament",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/534cb0c5-6060-40ff-b791-a5d2eb5e9ed4"
   ],
   [
    "2027-01-09",
@@ -2448,6 +2484,78 @@
    "Pleasant Hill High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/e889ed69-0449-44cf-a733-010bb3cd9e9d"
+  ],
+  [
+   "2027-01-14",
+   "06:30",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/4d78a709-d7af-41ff-840f-f5208c2c5a44"
+  ],
+  [
+   "2027-01-14",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6b10cd82-0b53-4d73-a89c-dd638c635b35"
+  ],
+  [
+   "2027-01-14",
+   "16:00",
+   "Special Olympics Basketball Practice",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/1381e960-6d96-4d9a-b108-5b55c8b1e778"
+  ],
+  [
+   "2027-01-14",
+   "16:30",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6566e97b-5ed0-4bde-b967-f2b02dbc8958"
+  ],
+  [
+   "2027-01-14",
+   "18:00",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e4bdf14d-b33d-4b48-b620-59c3ed289d66"
+  ],
+  [
+   "2027-01-14",
+   "",
+   "at Pleasant Hill Tournament",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/876ef5cb-7bd5-4f9c-9915-82d2485ff9f1"
   ],
   [
    "2027-02-15",
