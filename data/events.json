@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-30T23:23:20.163Z",
- "through": "2027-01-14",
+ "generated": "2026-12-02T07:58:31.396Z",
+ "through": "2027-01-16",
  "sources": {
   "og": {
    "ok": true,
-   "count": 212
+   "count": 219
   },
   "cmu": {
    "ok": true,
@@ -13,138 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-11-30",
-   "17:00",
-   "at Warrensburg Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Girls 7th/8th",
-   "A",
-   "Warrensburg Middle School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a060a5d6-3291-433a-b153-21a99bb067d2"
-  ],
-  [
-   "2026-11-30",
-   "17:00",
-   "vs Warrensburg Middle School",
-   "cheer",
-   "ms",
-   "Cheer · Coed middle school",
-   "H",
-   "Oak Grove Middle School (Middle School Gym) (also listed at Oak Grove High School)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2e7e34c9-36e5-4a49-b0b7-11db6e424847"
-  ],
-  [
-   "2026-11-30",
-   "17:00",
-   "vs Warrensburg Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Boys 7th/8th",
-   "H",
-   "Oak Grove Middle School (Middle School Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/19776f02-2f2a-4e6c-8092-6af9754309c8"
-  ],
-  [
-   "2026-11-30",
-   "19:30",
-   "at Platte County High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Winnetonka Senior High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/380c9476-a93a-4007-bbb2-d2dfacd65275"
-  ],
-  [
-   "2026-12-01",
-   "14:40",
-   "Scholar Bowl Practice",
-   "academic",
-   "hs",
-   "Scholar Bowl",
-   "",
-   "High School Media Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/1f984884-36a9-479f-987c-46552441372b"
-  ],
-  [
-   "2026-12-01",
-   "16:00",
-   "Special Olympics Basketball Practice",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/45a1c118-e0de-4ecc-8335-acdfc65d9957"
-  ],
-  [
-   "2026-12-01",
-   "16:30",
-   "at North Platte Junior/High School",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "North Platte Junior/High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/3821b933-6c77-431f-a965-57792dbc5c79"
-  ],
-  [
-   "2026-12-01",
-   "17:00",
-   "at Pleasant Hill Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Boys middle school",
-   "A",
-   "Pleasant Hill Middle School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/bf35b6c8-c717-481b-b785-1ca2b4d015ea"
-  ],
-  [
-   "2026-12-01",
-   "17:00",
-   "at Pleasant Hill Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Girls middle school",
-   "A",
-   "Pleasant Hill Middle School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d511b76b-9bb7-4869-9004-89acd3857240"
-  ],
-  [
-   "2026-12-01",
-   "17:30",
-   "at North Platte Junior/High School",
-   "sports",
-   "hs",
-   "Basketball · Boys JV",
-   "A",
-   "North Platte Junior/High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5c8b51ac-ec3f-426e-9339-84886743da1b"
-  ],
-  [
-   "2026-12-01",
-   "19:00",
-   "at North Platte Junior/High School",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "North Platte Junior/High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8b1cd2d4-f0ad-4154-9aab-2e2298f2ad21"
-  ],
   [
    "2026-12-02",
    "09:00",
@@ -722,6 +590,18 @@
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/2945f6fc-27ba-4e33-a619-1e327dfa8fbc"
   ],
   [
+   "2026-12-08",
+   "17:30",
+   "at Hogan Preparatory Academy High School (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/823ffb80-f9f9-4f1b-8db5-e25c40896e6b"
+  ],
+  [
    "2026-12-09",
    "09:00",
    "Elementary music practice",
@@ -927,6 +807,18 @@
   ],
   [
    "2026-12-10",
+   "17:00",
+   "Winter Guard Culver's Fundraiser in GV",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5ca3ae33-815a-41d2-a142-55cce0fe9daf"
+  ],
+  [
+   "2026-12-10",
    "18:00",
    "Elementary music evening show",
    "arts",
@@ -1020,6 +912,18 @@
    "Belton High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/91273084-1841-4b62-8b40-20d714791a9b"
+  ],
+  [
+   "2026-12-11",
+   "17:30",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ca5122ff-1df4-4a68-b37d-3467e2ab994d"
   ],
   [
    "2026-12-11",
@@ -1704,18 +1608,6 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/99da7524-a0bb-4e25-bd62-7b6dffe69e2f"
-  ],
-  [
-   "2026-12-30",
-   "",
-   "at ROLLA SR. HIGH (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Rolla Sr. High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e85d8553-0f2c-4894-9e8d-3f5c708c87fe"
   ],
   [
    "2026-12-30",
@@ -2556,6 +2448,198 @@
    "Pleasant Hill High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/876ef5cb-7bd5-4f9c-9915-82d2485ff9f1"
+  ],
+  [
+   "2027-01-14",
+   "",
+   "at Pleasant Hill High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/372facc6-5974-41dc-97cd-bab38c3e657f"
+  ],
+  [
+   "2027-01-15",
+   "16:00",
+   "Speech & Debate Varsity @ Liberty HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/72301276-37ef-4465-91bc-976bb6067953"
+  ],
+  [
+   "2027-01-15",
+   "16:00",
+   "Speech & Debate Novice @ Liberty North HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/11a175dd-9c86-4e60-aca2-ffbcf930383d"
+  ],
+  [
+   "2027-01-15",
+   "17:00",
+   "vs Odessa Middle School (double header)",
+   "sports",
+   "ms",
+   "Basketball · Boys 7th/8th",
+   "H",
+   "Oak Grove High School (Middle School Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d0c70d1d-1cd4-4df7-8938-2e12d33e0af7"
+  ],
+  [
+   "2027-01-15",
+   "17:00",
+   "vs Odessa Middle School",
+   "cheer",
+   "ms",
+   "Cheer · Coed middle school",
+   "H",
+   "Oak Grove Middle School (Middle School Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2481a9dd-83d1-49dd-829a-298980357032"
+  ],
+  [
+   "2027-01-15",
+   "17:00",
+   "at Odessa Middle School (double header)",
+   "sports",
+   "ms",
+   "Basketball · Girls 7th/8th",
+   "A",
+   "Odessa Middle School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/933ecf6b-6689-4be6-b50e-d92135d296e2"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "at Freshman Boys State (invitational)",
+   "sports",
+   "hs",
+   "Wrestling · Boys JV",
+   "A",
+   "Staley High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f5f6e78a-1821-4b33-a16b-bd69936ac3d0"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "at Pleasant Hill Tournament",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0361c9e3-c3c4-4089-be37-bf3be20fc7f2"
+  ],
+  [
+   "2027-01-15",
+   "",
+   "at Pleasant Hill High (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Pleasant Hill High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/479ba763-c8ab-43ec-aa17-f7b783029f94"
+  ],
+  [
+   "2027-01-15",
+   "all",
+   "All- District Jazz Band Clinic @ Warrensburg HS",
+   "arts",
+   "other",
+   "Band",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/35705298-2df0-45ae-920e-ca8489e08951"
+  ],
+  [
+   "2027-01-16",
+   "07:00",
+   "Area Tournament SOMO (TBD exact times)",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f76401e5-d524-421e-9637-dc1cc3abdea1"
+  ],
+  [
+   "2027-01-16",
+   "10:00",
+   "vs Girls Panther Classic (tournament)",
+   "sports",
+   "hs",
+   "Wrestling · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/cb3a7dde-2c2c-478d-9bba-3854a0713f28"
+  ],
+  [
+   "2027-01-16",
+   "19:00",
+   "Court/Mat Warming",
+   "sports",
+   "hs",
+   "STUCO",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5cd5bc49-b24f-466c-b62e-f221d4572cf6"
+  ],
+  [
+   "2027-01-16",
+   "all",
+   "Speech & Debate Varsity @ Liberty HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d91b3c3d-fc55-4243-986d-2bdfae22e37b"
+  ],
+  [
+   "2027-01-16",
+   "all",
+   "All-District Jazz Concert @ Sedalia HS",
+   "arts",
+   "other",
+   "Band",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7d64537d-a9d4-4225-90c5-36f8cd40a654"
+  ],
+  [
+   "2027-01-16",
+   "all",
+   "Speech & Debate Novice @ Liberty North HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/faca6c7d-ddc9-4428-ba76-f93a8123e655"
   ],
   [
    "2027-02-15",
