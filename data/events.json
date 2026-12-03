@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-02T07:58:31.396Z",
+ "generated": "2026-12-03T12:35:38.420Z",
  "through": "2027-01-16",
  "sources": {
   "og": {
    "ok": true,
-   "count": 219
+   "count": 207
   },
   "cmu": {
    "ok": true,
@@ -13,138 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-02",
-   "09:00",
-   "D.A.R.E graduation practice",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0b0e07e3-995b-4cc1-96f0-fa9fa3d265a2"
-  ],
-  [
-   "2026-12-02",
-   "14:45",
-   "Signing Ceremony",
-   "school",
-   "hs",
-   "High school",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0ed59b7a-1a9d-4574-8d67-ac0ee919e092"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "at Richmond High School",
-   "sports",
-   "ms",
-   "Wrestling · Boys middle school",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e01eb5a0-c685-44da-bd2a-b6e9bcd33c73"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "at Richmond High School",
-   "sports",
-   "ms",
-   "Wrestling · Girls middle school",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/295c3836-8092-4797-a7a3-f1e56ffd00a1"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "at Pleasant Hill Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Boys 7th/8th",
-   "A",
-   "Pleasant Hill Middle School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/400b16cc-d6ec-488b-af22-178ae6395ffb"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "at Richmond High School",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5253cd20-b2bb-4f84-ba8a-f4810317e5ed"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "vs Pleasant Hill Middle School",
-   "cheer",
-   "ms",
-   "Cheer · Coed middle school",
-   "H",
-   "Oak Grove Middle School (Middle School Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9e9f024f-3069-48d3-a605-c0302c0a1c90"
-  ],
-  [
-   "2026-12-02",
-   "17:00",
-   "vs Pleasant Hill Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Girls 7th/8th",
-   "H",
-   "Oak Grove Middle School (Middle School Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ad8dbf57-face-4425-9fa0-34478a842732"
-  ],
-  [
-   "2026-12-02",
-   "17:30",
-   "at Richmond High School",
-   "sports",
-   "hs",
-   "Wrestling · Boys JV",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6484ffdf-0dad-463d-a531-c5eaca1a2dd8"
-  ],
-  [
-   "2026-12-02",
-   "17:30",
-   "at Richmond High School",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c12722e0-326c-47d1-beae-11d5df0197ac"
-  ],
-  [
-   "2026-12-02",
-   "19:30",
-   "at Winnetonka Senior High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Winnetonka Senior High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f20b0891-f5dc-4f47-be91-2b8365f799c2"
-  ],
   [
    "2026-12-03",
    "14:40",
@@ -950,18 +818,6 @@
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/405492a3-4d4c-4c70-998c-7e9dadf39743"
   ],
   [
-   "2026-12-11",
-   "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f8602912-d721-4ead-b460-956bd1950e9e"
-  ],
-  [
    "2026-12-12",
    "08:30",
    "Santa Classic Basketball Tournament",
@@ -1431,18 +1287,6 @@
   ],
   [
    "2026-12-18",
-   "",
-   "at Lee's Summit Tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Lee's Summit High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d9dd7868-64e2-4f79-83b5-a1c938044643"
-  ],
-  [
-   "2026-12-18",
    "all",
    "Early Release (End of 1st Semester)",
    "school",
@@ -1608,6 +1452,18 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/99da7524-a0bb-4e25-bd62-7b6dffe69e2f"
+  ],
+  [
+   "2026-12-30",
+   "",
+   "at ROLLA SR. HIGH (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Rolla Sr. High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e85d8553-0f2c-4894-9e8d-3f5c708c87fe"
   ],
   [
    "2026-12-30",
