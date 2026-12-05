@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-04T19:02:14.374Z",
- "through": "2027-01-18",
+ "generated": "2026-12-05T18:46:58.111Z",
+ "through": "2027-01-19",
  "sources": {
   "og": {
    "ok": true,
-   "count": 205
+   "count": 208
   },
   "cmu": {
    "ok": true,
@@ -13,90 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-04",
-   "16:00",
-   "Speech & Debate Varsity @ Truman HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6d794267-6b24-44e7-b6f6-f840f8aead3c"
-  ],
-  [
-   "2026-12-04",
-   "16:00",
-   "Speech & Debate Novice @ William Chrisman HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/94889fb7-b946-4dfc-966d-f8bfd6f1b8f6"
-  ],
-  [
-   "2026-12-04",
-   "16:30",
-   "at MOBERLY SR. HIGH",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "Moberly Sr. High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/47797720-fc80-498e-8a98-d085f47fa017"
-  ],
-  [
-   "2026-12-04",
-   "17:00",
-   "at GRANDVIEW SR. HIGH (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Winnetonka Senior High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e6d53419-293b-4f5b-8b61-09d4539b9407"
-  ],
-  [
-   "2026-12-04",
-   "17:30",
-   "at MOBERLY SR. HIGH",
-   "sports",
-   "hs",
-   "Basketball · Boys JV",
-   "A",
-   "Moberly Sr. High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9d92a2ea-aabb-419e-b8a7-bf6a48d5ed4a"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "Canceled: (pep band performs)",
-   "arts",
-   "hs",
-   "Band",
-   "",
-   "High School Main Gym",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/3940052a-a405-460b-ab8f-11b8bb518f04"
-  ],
-  [
-   "2026-12-04",
-   "19:00",
-   "at MOBERLY SR. HIGH",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Moberly Sr. High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/fb7b20ab-a8b5-4f55-b3f5-6c992df72e51"
-  ],
   [
    "2026-12-05",
    "09:00",
@@ -1347,18 +1263,6 @@
   ],
   [
    "2026-12-29",
-   "",
-   "at Carthage Senior High School (invitational)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Carthage Senior High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7e2076f2-865b-4a67-8e64-56059f3f8e56"
-  ],
-  [
-   "2026-12-29",
    "all",
    "No School (Winter Break)",
    "school",
@@ -1692,6 +1596,18 @@
    "Chillicothe High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/459a9a8a-86fb-4cdd-8b82-049b92e5a8c1"
+  ],
+  [
+   "2027-01-06",
+   "18:00",
+   "Rural School Town Hall",
+   "school",
+   "other",
+   "District",
+   "",
+   "Performing Arts Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/de78e15b-1d08-4063-989b-b73ca75d082c"
   ],
   [
    "2027-01-07",
@@ -2472,6 +2388,126 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/f34b63d8-75a7-483c-9099-d6052d92c8cc"
+  ],
+  [
+   "2027-01-19",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8755ac79-22c5-4817-a146-741e7dcbf6fc"
+  ],
+  [
+   "2027-01-19",
+   "16:30",
+   "vs Clinton High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/dfa4378d-38d9-4d7b-90e1-6fb97f754879"
+  ],
+  [
+   "2027-01-19",
+   "16:30",
+   "vs Clinton High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "H",
+   "Oak Grove High School (High School Auxiliary Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/005af26c-d091-4f05-8eb3-a64757bb39fb"
+  ],
+  [
+   "2027-01-19",
+   "17:00",
+   "at Harrisonville Middle School (double header)",
+   "sports",
+   "ms",
+   "Basketball · Boys 7th/8th",
+   "A",
+   "Harrisonville Middle School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f0fbedd5-d731-4cd5-81e9-c1cf858f5a38"
+  ],
+  [
+   "2027-01-19",
+   "17:00",
+   "vs Harrisonville Middle School (double header)",
+   "sports",
+   "ms",
+   "Basketball · Girls 7th/8th",
+   "H",
+   "Oak Grove Middle School (Middle School Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/844b6455-d0e3-4161-8a66-c6a60d73f57c"
+  ],
+  [
+   "2027-01-19",
+   "17:00",
+   "vs Harrisonville Middle School",
+   "cheer",
+   "ms",
+   "Cheer · Coed middle school",
+   "H",
+   "Oak Grove Middle School (Middle School Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/38501c8a-3769-43b3-bc01-988afd4e7f36"
+  ],
+  [
+   "2027-01-19",
+   "17:30",
+   "Pep Band Performs",
+   "arts",
+   "hs",
+   "Band",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a60f8f0a-cfff-4aac-89f3-4eff2dea2b73"
+  ],
+  [
+   "2027-01-19",
+   "17:30",
+   "vs Clinton High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "H",
+   "Oak Grove High School (High School Auxiliary Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5dc0352e-b3fc-486d-84a6-fd38764cfa8c"
+  ],
+  [
+   "2027-01-19",
+   "17:30",
+   "vs Clinton High School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/29793d25-d005-4c88-b882-5318893ff3c6"
+  ],
+  [
+   "2027-01-19",
+   "19:00",
+   "vs Clinton High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/56797fef-65b1-4708-be0b-8ee4a29909da"
   ],
   [
    "2027-02-15",
