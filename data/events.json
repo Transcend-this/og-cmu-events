@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-05T18:46:58.111Z",
- "through": "2027-01-19",
+ "generated": "2026-12-06T18:43:37.468Z",
+ "through": "2027-01-20",
  "sources": {
   "og": {
    "ok": true,
-   "count": 208
+   "count": 209
   },
   "cmu": {
    "ok": true,
@@ -13,54 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-05",
-   "09:00",
-   "at Pleasant Hill Tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Pleasant Hill High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/17107817-f88e-44ac-b32e-123cf1f55e09"
-  ],
-  [
-   "2026-12-05",
-   "all",
-   "Speech & Debate Varsity @ Truman HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/30a540ab-1bd7-4ba8-bb42-1a21902af831"
-  ],
-  [
-   "2026-12-05",
-   "all",
-   "Band All-State Band Auditions @ Columbia, MO",
-   "arts",
-   "hs",
-   "Band",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7c11f46a-6110-4ee6-aecc-7ac39e4d2ad0"
-  ],
-  [
-   "2026-12-05",
-   "all",
-   "Speech & Debate Novice @ William Chrisman HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/85845543-4913-4e49-befc-e5d763ed90e2"
-  ],
   [
    "2026-12-07",
    "14:45",
@@ -1260,6 +1212,18 @@
    "Rolla Sr. High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/d9e79217-aa02-436a-bb64-4f1ac8c18bda"
+  ],
+  [
+   "2026-12-29",
+   "",
+   "at Carthage Senior High School (invitational)",
+   "sports",
+   "hs",
+   "Wrestling · Boys varsity",
+   "A",
+   "Carthage Senior High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7e2076f2-865b-4a67-8e64-56059f3f8e56"
   ],
   [
    "2026-12-29",
@@ -2508,6 +2472,54 @@
    "Oak Grove High School (High School Main Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/56797fef-65b1-4708-be0b-8ee4a29909da"
+  ],
+  [
+   "2027-01-20",
+   "17:30",
+   "vs St. Michael the Archangel Catholic High School (tournament)",
+   "sports",
+   "hs",
+   "Wrestling · Boys JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/133e9582-4885-48f5-b9f8-5a6547008f11"
+  ],
+  [
+   "2027-01-20",
+   "17:30",
+   "vs St. Michael the Archangel Catholic High School (tri)",
+   "sports",
+   "hs",
+   "Wrestling · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/4d17c33f-deff-4fbc-b7e4-7033ab19b512"
+  ],
+  [
+   "2027-01-20",
+   "17:30",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Wrestling · Boys JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b3264015-2b19-407c-a819-f22b1d3522d3"
+  ],
+  [
+   "2027-01-20",
+   "19:00",
+   "School Board Meeting",
+   "school",
+   "other",
+   "District",
+   "",
+   "Board Room",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/91e21a52-8c54-49c7-ae44-20ea34f19b17"
   ],
   [
    "2027-02-15",
