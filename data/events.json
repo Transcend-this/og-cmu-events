@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06T18:43:37.468Z",
- "through": "2027-01-20",
+ "generated": "2026-12-07T23:49:07.286Z",
+ "through": "2027-01-21",
  "sources": {
   "og": {
    "ok": true,
-   "count": 209
+   "count": 213
   },
   "cmu": {
    "ok": true,
@@ -39,30 +39,6 @@
   ],
   [
    "2026-12-07",
-   "16:00",
-   "at Excelsior Springs Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Boys middle school",
-   "A",
-   "Excelsior Springs High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6cd27afa-0545-4a2d-beca-424501849f9e"
-  ],
-  [
-   "2026-12-07",
-   "16:00",
-   "at Excelsior Springs Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Girls middle school",
-   "A",
-   "Excelsior Springs High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/36dccc13-5085-4e16-bc75-eae4bff05fc0"
-  ],
-  [
-   "2026-12-07",
    "16:30",
    "at Richmond High School (tournament)",
    "sports",
@@ -84,6 +60,30 @@
    "Richmond High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/f2cee80b-68b2-4ae4-b10b-bc9c058fecb1"
+  ],
+  [
+   "2026-12-07",
+   "17:00",
+   "at Excelsior Springs Middle School",
+   "sports",
+   "ms",
+   "Wrestling · Boys middle school",
+   "A",
+   "Excelsior Springs High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6cd27afa-0545-4a2d-beca-424501849f9e"
+  ],
+  [
+   "2026-12-07",
+   "17:00",
+   "at Excelsior Springs Middle School",
+   "sports",
+   "ms",
+   "Wrestling · Girls middle school",
+   "A",
+   "Excelsior Springs High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/36dccc13-5085-4e16-bc75-eae4bff05fc0"
   ],
   [
    "2026-12-07",
@@ -2520,6 +2520,54 @@
    "Board Room",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/91e21a52-8c54-49c7-ae44-20ea34f19b17"
+  ],
+  [
+   "2027-01-21",
+   "06:30",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e159a3ff-8807-4ae7-8072-01045fb9c890"
+  ],
+  [
+   "2027-01-21",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/59431917-1df2-4d39-ad29-ce4c45fee7a0"
+  ],
+  [
+   "2027-01-21",
+   "16:00",
+   "at Harrisonville High School (tournament)",
+   "sports",
+   "hs",
+   "Wrestling · Girls varsity",
+   "A",
+   "Harrisonville High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5f1e1152-eb38-4788-b131-9fab9208e4ae"
+  ],
+  [
+   "2027-01-21",
+   "17:30",
+   "at Lafayette Co High",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7ff64dce-790c-4ee6-abbc-8e358c6f1c48"
   ],
   [
    "2027-02-15",
