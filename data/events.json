@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-07T23:49:07.286Z",
- "through": "2027-01-21",
+ "generated": "2026-12-08T21:56:10.457Z",
+ "through": "2027-01-22",
  "sources": {
   "og": {
    "ok": true,
-   "count": 213
+   "count": 210
   },
   "cmu": {
    "ok": true,
@@ -13,126 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-07",
-   "14:45",
-   "PTO Holiday Shop",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/97748e2b-9d3a-48cf-b284-0a5026f8e8c4"
-  ],
-  [
-   "2026-12-07",
-   "16:00",
-   "at Belton High School (invitational)",
-   "sports",
-   "hs",
-   "Wrestling · Boys JV",
-   "A",
-   "Belton High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/abf2822a-00c5-44fb-9448-860fe51c4dff"
-  ],
-  [
-   "2026-12-07",
-   "16:30",
-   "at Richmond High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5348ced6-7913-4c73-b86d-889a7b638d81"
-  ],
-  [
-   "2026-12-07",
-   "16:30",
-   "at Holden High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f2cee80b-68b2-4ae4-b10b-bc9c058fecb1"
-  ],
-  [
-   "2026-12-07",
-   "17:00",
-   "at Excelsior Springs Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Boys middle school",
-   "A",
-   "Excelsior Springs High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6cd27afa-0545-4a2d-beca-424501849f9e"
-  ],
-  [
-   "2026-12-07",
-   "17:00",
-   "at Excelsior Springs Middle School",
-   "sports",
-   "ms",
-   "Wrestling · Girls middle school",
-   "A",
-   "Excelsior Springs High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/36dccc13-5085-4e16-bc75-eae4bff05fc0"
-  ],
-  [
-   "2026-12-07",
-   "17:00",
-   "at Clinton Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Boys 7th/8th",
-   "A",
-   "Clinton Middle School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/65c17d29-213c-4696-9900-daeb47733e1e"
-  ],
-  [
-   "2026-12-07",
-   "17:00",
-   "vs Clinton Middle School",
-   "cheer",
-   "ms",
-   "Cheer · Coed middle school",
-   "H",
-   "Oak Grove Middle School (Middle School Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8dc6b1b8-eadc-4587-ba79-732effa1900d"
-  ],
-  [
-   "2026-12-07",
-   "17:00",
-   "vs Clinton Middle School (double header)",
-   "sports",
-   "ms",
-   "Basketball · Girls 7th/8th",
-   "H",
-   "Oak Grove Middle School (Middle School Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/64ac1072-dffe-4b39-a894-da46dd01dfaa"
-  ],
-  [
-   "2026-12-07",
-   "17:30",
-   "at Cameron High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/fad9e193-3f30-4d9a-bfe6-bfae25cd1ad0"
-  ],
   [
    "2026-12-08",
    "09:00",
@@ -340,6 +220,18 @@
   [
    "2026-12-09",
    "17:30",
+   "at HIGBEE HIGH (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f8602912-d721-4ead-b460-956bd1950e9e"
+  ],
+  [
+   "2026-12-09",
+   "17:30",
    "vs St Pius X High School",
    "sports",
    "hs",
@@ -427,18 +319,6 @@
    "at Lafayette Co High (tournament)",
    "sports",
    "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f8602912-d721-4ead-b460-956bd1950e9e"
-  ],
-  [
-   "2026-12-10",
-   "17:30",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
    "Basketball · Boys varsity",
    "A",
    "Lafayette Co High",
@@ -495,6 +375,18 @@
   ],
   [
    "2026-12-11",
+   "15:30",
+   "at Belton High School (tournament)",
+   "sports",
+   "hs",
+   "Wrestling · Girls varsity",
+   "A",
+   "Belton High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/91273084-1841-4b62-8b40-20d714791a9b"
+  ],
+  [
+   "2026-12-11",
    "16:00",
    "Speech & Debate Novice @ Raytown HS",
    "academic",
@@ -516,18 +408,6 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/e889ccd3-921b-4ddb-99b0-82d0be74f068"
-  ],
-  [
-   "2026-12-11",
-   "17:00",
-   "at Belton High School (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Belton High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/91273084-1841-4b62-8b40-20d714791a9b"
   ],
   [
    "2026-12-11",
@@ -2568,6 +2448,90 @@
    "Lafayette Co High",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/7ff64dce-790c-4ee6-abbc-8e358c6f1c48"
+  ],
+  [
+   "2027-01-22",
+   "16:00",
+   "at Platte County High School (tournament)",
+   "sports",
+   "hs",
+   "Wrestling · Boys varsity",
+   "A",
+   "Platte County High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9f45fae7-7572-42d9-9628-f655b57c69c9"
+  ],
+  [
+   "2027-01-22",
+   "16:30",
+   "vs Center Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "H",
+   "Oak Grove High School (High School Auxiliary Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6da2a296-2417-4f5e-8edf-6910e39cc64b"
+  ],
+  [
+   "2027-01-22",
+   "16:30",
+   "vs Center Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d535db90-6930-460f-a8dc-bbae9435dd19"
+  ],
+  [
+   "2027-01-22",
+   "17:30",
+   "Pep Band Performs",
+   "arts",
+   "hs",
+   "Band",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2ef5ffba-4137-4e99-ab78-75b70b7b558a"
+  ],
+  [
+   "2027-01-22",
+   "17:30",
+   "vs Center Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/859972a0-a5da-42c3-9ff4-04c95a81b7ca"
+  ],
+  [
+   "2027-01-22",
+   "17:30",
+   "vs Center Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "H",
+   "Oak Grove High School (High School Auxiliary Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f4c8d520-5e79-40d2-8f31-41c8d9938fee"
+  ],
+  [
+   "2027-01-22",
+   "19:00",
+   "vs Center Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/276cc105-6e2e-43ce-a8d6-baf59bf4366b"
   ],
   [
    "2027-02-15",
