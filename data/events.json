@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T21:56:10.457Z",
- "through": "2027-01-22",
+ "generated": "2026-12-10T00:53:20.805Z",
+ "through": "2027-01-23",
  "sources": {
   "og": {
    "ok": true,
-   "count": 210
+   "count": 203
   },
   "cmu": {
    "ok": true,
@@ -13,102 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-08",
-   "09:00",
-   "Elementary music practice",
-   "arts",
-   "other",
-   "Elementary",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/49b821de-f05b-41c0-8156-bf541f0e78d1"
-  ],
-  [
-   "2026-12-08",
-   "14:40",
-   "Scholar Bowl Practice",
-   "academic",
-   "hs",
-   "Scholar Bowl",
-   "",
-   "High School Media Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d4cea149-e6e7-4941-8ffb-86f31280dbc1"
-  ],
-  [
-   "2026-12-08",
-   "14:45",
-   "PTO Holiday Shop",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e0f3e321-1f43-445d-8152-1f7944e91799"
-  ],
-  [
-   "2026-12-08",
-   "16:00",
-   "Special Olympics Basketball Practice",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/4e47fb82-084a-4824-922d-ece083fa2df3"
-  ],
-  [
-   "2026-12-08",
-   "16:00",
-   "at Battle of the Braids",
-   "sports",
-   "ms",
-   "Wrestling · Girls middle school",
-   "A",
-   "Fort Osage High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/591cd6b6-70e5-41ea-b5c5-3d71c3b2dee1"
-  ],
-  [
-   "2026-12-08",
-   "16:00",
-   "at Battle of the Braids (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Fort Osage High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ffbad58a-29d2-4b87-8671-8016d4b86e46"
-  ],
-  [
-   "2026-12-08",
-   "17:30",
-   "FFA Fall Awards Banquet",
-   "academic",
-   "hs",
-   "High school",
-   "",
-   "High School Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2945f6fc-27ba-4e33-a619-1e327dfa8fbc"
-  ],
-  [
-   "2026-12-08",
-   "17:30",
-   "at Hogan Preparatory Academy High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/823ffb80-f9f9-4f1b-8db5-e25c40896e6b"
-  ],
   [
    "2026-12-09",
    "09:00",
@@ -316,7 +220,7 @@
   [
    "2026-12-10",
    "17:30",
-   "at Lafayette Co High (tournament)",
+   "at Odessa High School (tournament)",
    "sports",
    "hs",
    "Basketball · Boys varsity",
@@ -439,18 +343,6 @@
    "at Lafayette Co High (tournament)",
    "sports",
    "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/405492a3-4d4c-4c70-998c-7e9dadf39743"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
    "Basketball · Girls varsity",
    "A",
    "Lafayette Co High",
@@ -561,7 +453,7 @@
    "ms",
    "Wrestling · Boys middle school",
    "A",
-   "OTMS wrestling meet",
+   "Osage Trail Middle",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/470577bc-4d0b-4d7f-8e14-b60690cae068"
   ],
@@ -2532,6 +2424,30 @@
    "Oak Grove High School (High School Main Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/276cc105-6e2e-43ce-a8d6-baf59bf4366b"
+  ],
+  [
+   "2027-01-23",
+   "",
+   "at Knob Noster High School (invitational)",
+   "sports",
+   "hs",
+   "Wrestling · Girls varsity",
+   "A",
+   "Knob Noster High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/98c2dee0-c12b-49f3-a588-3e96bd7c7972"
+  ],
+  [
+   "2027-01-23",
+   "all",
+   "Battle of the Best",
+   "arts",
+   "hs",
+   "Choir · High school",
+   "",
+   "Pleasant Hill High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7dcbaa4c-7319-42c4-b570-fde5f4edd25d"
   ],
   [
    "2027-02-15",
