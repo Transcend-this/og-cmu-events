@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11T03:23:42.079Z",
- "through": "2027-01-23",
+ "generated": "2026-12-12T03:21:05.332Z",
+ "through": "2027-01-25",
  "sources": {
   "og": {
    "ok": true,
-   "count": 190
+   "count": 184
   },
   "cmu": {
    "ok": true,
@@ -13,114 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-10",
-   "09:00",
-   "Elementary music day show",
-   "arts",
-   "other",
-   "Elementary",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d4836294-2c3d-4ef9-b43c-2f8523e940c3"
-  ],
-  [
-   "2026-12-10",
-   "14:40",
-   "Scholar Bowl Practice",
-   "academic",
-   "hs",
-   "Scholar Bowl",
-   "",
-   "High School Media Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/bd4b9dd9-b2cd-4bf1-afbc-6f65c0f916d6"
-  ],
-  [
-   "2026-12-10",
-   "14:45",
-   "PTO Holiday Shop",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9685cdee-f1bd-44f8-8873-9e07296ab0e1"
-  ],
-  [
-   "2026-12-10",
-   "15:00",
-   "Special Olympics Basketball Practice",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9acdee7a-70a9-445d-9d63-bc7cfa3a7eeb"
-  ],
-  [
-   "2026-12-10",
-   "17:00",
-   "Winter Guard Culver's Fundraiser in GV",
-   "arts",
-   "hs",
-   "Color guard",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5ca3ae33-815a-41d2-a142-55cce0fe9daf"
-  ],
-  [
-   "2026-12-10",
-   "17:30",
-   "at Odessa High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/0761a846-2080-4866-9672-f2db50bffbc1"
-  ],
-  [
-   "2026-12-10",
-   "18:00",
-   "at Odessa High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "A",
-   "Richmond High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d2e5719f-a114-4bba-a6a7-d448a3e87c24"
-  ],
-  [
-   "2026-12-10",
-   "18:00",
-   "Elementary music evening show",
-   "arts",
-   "other",
-   "Elementary",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8f796c84-1e47-4c47-8453-e7145ec69353"
-  ],
-  [
-   "2026-12-10",
-   "19:00",
-   "Elementary Music Concert",
-   "arts",
-   "other",
-   "Elementary",
-   "",
-   "Performing Arts Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/83848591-edf7-4710-ab4f-a17e034198fc"
-  ],
   [
    "2026-12-11",
    "14:45",
@@ -2292,6 +2184,42 @@
    "Pleasant Hill High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/7dcbaa4c-7319-42c4-b570-fde5f4edd25d"
+  ],
+  [
+   "2027-01-25",
+   "17:00",
+   "at Harrisonville High School",
+   "sports",
+   "hs",
+   "Wrestling · Boys varsity",
+   "A",
+   "Harrisonville High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/75e93801-0a03-468a-8c86-2ab92707fe62"
+  ],
+  [
+   "2027-01-25",
+   "17:00",
+   "at Harrisonville High School",
+   "sports",
+   "hs",
+   "Wrestling · Boys JV",
+   "A",
+   "Harrisonville High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/983db9f8-01a1-429b-a77a-a5daf331ad09"
+  ],
+  [
+   "2027-01-25",
+   "19:00",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e2ac9c38-3415-441c-ae91-abea7bae13bf"
   ],
   [
    "2027-02-15",
