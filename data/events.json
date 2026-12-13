@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T03:21:05.332Z",
- "through": "2027-01-25",
+ "generated": "2026-12-13T01:59:42.105Z",
+ "through": "2027-01-26",
  "sources": {
   "og": {
    "ok": true,
@@ -13,78 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-11",
-   "14:45",
-   "PTO Holiday Shop",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/17d82720-7928-4368-82d0-4ce41e1a9523"
-  ],
-  [
-   "2026-12-11",
-   "15:30",
-   "at Belton High School (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Belton High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/91273084-1841-4b62-8b40-20d714791a9b"
-  ],
-  [
-   "2026-12-11",
-   "16:00",
-   "Speech & Debate Novice @ Raytown HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/3fe50cbb-4e81-42ce-8554-23dd8963c66a"
-  ],
-  [
-   "2026-12-11",
-   "16:00",
-   "Speech & Debate Varsity @ Raytown South HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e889ccd3-921b-4ddb-99b0-82d0be74f068"
-  ],
-  [
-   "2026-12-11",
-   "17:30",
-   "Winter Guard Practice",
-   "arts",
-   "hs",
-   "Color guard",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ca5122ff-1df4-4a68-b37d-3467e2ab994d"
-  ],
-  [
-   "2026-12-11",
-   "",
-   "at LSN tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Lees Summit North High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b17f6c0c-6155-45ea-a208-39df7726d9d5"
-  ],
   [
    "2026-12-12",
    "08:30",
@@ -135,6 +63,18 @@
   ],
   [
    "2026-12-12",
+   "19:30",
+   "at Warrensburg High School (tournament)",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Lafayette Co High",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
+  ],
+  [
+   "2026-12-12",
    "",
    "at LSN tournament (tournament)",
    "sports",
@@ -144,18 +84,6 @@
    "Lees Summit North High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/641db5b5-97c4-4c43-b6d7-4b341431f58b"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
   ],
   [
    "2026-12-12",
@@ -2220,6 +2148,78 @@
    "Elementary Cafeteria",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/e2ac9c38-3415-441c-ae91-abea7bae13bf"
+  ],
+  [
+   "2027-01-26",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c90500d2-5737-477f-93b2-f3af3a1486a4"
+  ],
+  [
+   "2027-01-26",
+   "16:30",
+   "at St Pius X High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "A",
+   "St Pius X High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/09724d51-53fa-4d46-9bd3-3fd6d1ec9ac3"
+  ],
+  [
+   "2027-01-26",
+   "17:30",
+   "at St Pius X High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "A",
+   "St Pius X High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/efa56ee9-d6ea-4220-a8c0-b89df92aa703"
+  ],
+  [
+   "2027-01-26",
+   "17:30",
+   "at St Pius X High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "A",
+   "St Pius X High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d6e5a7c1-0f7c-4a19-ba3e-e59150008227"
+  ],
+  [
+   "2027-01-26",
+   "19:00",
+   "at St Pius X High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "St Pius X High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a4d3593f-ac81-451f-8ed1-10b4559f39d6"
+  ],
+  [
+   "2027-01-26",
+   "19:00",
+   "at St Pius X High School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "St Pius X High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9cff41d5-83ea-4d3b-95f2-6066c72c54eb"
   ],
   [
    "2027-02-15",
