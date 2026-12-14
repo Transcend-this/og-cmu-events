@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-13T01:59:42.105Z",
- "through": "2027-01-26",
+ "generated": "2026-12-14T01:53:42.450Z",
+ "through": "2027-01-27",
  "sources": {
   "og": {
    "ok": true,
-   "count": 184
+   "count": 178
   },
   "cmu": {
    "ok": true,
@@ -13,102 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-12",
-   "08:30",
-   "Santa Classic Basketball Tournament",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/608c8f6e-cf6e-4108-a6ad-a35bf5055984"
-  ],
-  [
-   "2026-12-12",
-   "09:00",
-   "at Belton High School (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Belton High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a74e5ef9-1d27-42cd-8ccb-2135b3b255e3"
-  ],
-  [
-   "2026-12-12",
-   "09:30",
-   "at Harrisonville JV tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys JV",
-   "A",
-   "Harrisonville High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a8001439-18e8-43b5-b149-314bf7708636"
-  ],
-  [
-   "2026-12-12",
-   "18:00",
-   "at Lafayette Co High (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a9f89e56-c236-400b-a352-4d7ac184a178"
-  ],
-  [
-   "2026-12-12",
-   "19:30",
-   "at Warrensburg High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Lafayette Co High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/55cb5316-c06e-4781-a71a-b100007e4cd7"
-  ],
-  [
-   "2026-12-12",
-   "",
-   "at LSN tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Lees Summit North High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/641db5b5-97c4-4c43-b6d7-4b341431f58b"
-  ],
-  [
-   "2026-12-12",
-   "all",
-   "Speech & Debate Varsity @ Raytown South HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/dfc9d1c2-e2da-480f-852f-7107d6300471"
-  ],
-  [
-   "2026-12-12",
-   "all",
-   "Speech & Debate Novice @ Raytown HS",
-   "academic",
-   "hs",
-   "Speech and Debate",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2c310d02-8de2-42bc-9480-b44e662b7939"
-  ],
   [
    "2026-12-14",
    "16:00",
@@ -2220,6 +2124,30 @@
    "St Pius X High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/9cff41d5-83ea-4d3b-95f2-6066c72c54eb"
+  ],
+  [
+   "2027-01-27",
+   "17:00",
+   "Harrisonville Quad",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "Harrisonville High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7053b95c-92f7-4ca0-a740-d37134f560f4"
+  ],
+  [
+   "2027-01-27",
+   "all",
+   "Choir All State",
+   "arts",
+   "hs",
+   "Choir · High school",
+   "",
+   "Margaritaville",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/1b69ad77-76a0-4fd0-bfde-304f765b73b4"
   ],
   [
    "2027-02-15",
