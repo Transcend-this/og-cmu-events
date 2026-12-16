@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T07:38:26.621Z",
+ "generated": "2026-12-16T04:44:26.854Z",
  "through": "2027-01-29",
  "sources": {
   "og": {
@@ -208,18 +208,6 @@
   [
    "2026-12-17",
    "17:30",
-   "at Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Girls JV",
-   "A",
-   "Boonville High School (High School Auxiliary Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2983fc1b-b5a6-42fa-86bf-6b6fdba96757"
-  ],
-  [
-   "2026-12-17",
-   "17:30",
    "vs Boonville High School",
    "sports",
    "hs",
@@ -228,6 +216,18 @@
    "Oak Grove High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/9ca3b99b-e1be-4dad-bf9c-6c42e7f43ab9"
+  ],
+  [
+   "2026-12-17",
+   "18:00",
+   "at Boonville High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "A",
+   "Boonville High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/826870be-0138-4ce9-9119-041083b89fc2"
   ],
   [
    "2026-12-17",
@@ -412,7 +412,7 @@
   [
    "2026-12-28",
    "",
-   "at ROLLA SR. HIGH (tournament)",
+   "at Mexico High School (tournament)",
    "sports",
    "hs",
    "Basketball · Boys varsity",
@@ -621,7 +621,7 @@
    "hs",
    "Basketball · Boys JV",
    "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "Oak Grove Middle School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/3f6b6439-7fc3-4a53-b27b-cad08d8d190c"
   ],
@@ -645,7 +645,7 @@
    "ms",
    "Basketball · Girls 7th/8th",
    "H",
-   "Oak Grove Middle School (Middle School Gym)",
+   "Oak Grove Middle School (Elementary Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/99f216b0-2063-440e-803f-b93113e85035"
   ],
@@ -669,7 +669,7 @@
    "ms",
    "Cheer · Coed middle school",
    "H",
-   "Oak Grove Middle School (Middle School Gym)",
+   "Oak Grove Middle School (Elementary Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/f3f6ca5a-2a13-40ee-a7c9-26c54893e7fa"
   ],
@@ -681,7 +681,7 @@
    "hs",
    "Basketball · Boys C team",
    "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "Oak Grove Middle School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/97776687-1174-4910-96e7-53e1b06d7519"
   ],
@@ -933,7 +933,7 @@
    "hs",
    "Basketball · Boys JV",
    "H",
-   "Oak Grove High School (High School Main Gym)",
+   "Oak Grove High School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/20f60c69-0140-4405-b6d7-4908818a9720"
   ],
@@ -1204,7 +1204,7 @@
   [
    "2027-01-13",
    "17:00",
-   "vs Oak Grove Tri (Boys Senior Night) (tournament)",
+   "vs Oak Grove Triangular (tournament)",
    "sports",
    "hs",
    "Wrestling · Boys varsity",
@@ -1617,7 +1617,7 @@
    "hs",
    "Basketball · Boys JV",
    "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "Oak Grove High School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/005af26c-d091-4f05-8eb3-a64757bb39fb"
   ],
@@ -1641,7 +1641,7 @@
    "ms",
    "Basketball · Girls 7th/8th",
    "H",
-   "Oak Grove Middle School (Middle School Gym)",
+   "Oak Grove Middle School (Elementary Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/844b6455-d0e3-4161-8a66-c6a60d73f57c"
   ],
@@ -1653,7 +1653,7 @@
    "ms",
    "Cheer · Coed middle school",
    "H",
-   "Oak Grove Middle School (Middle School Gym)",
+   "Oak Grove Middle School (Elementary Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/38501c8a-3769-43b3-bc01-988afd4e7f36"
   ],
@@ -1677,7 +1677,7 @@
    "hs",
    "Basketball · Boys C team",
    "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "Oak Grove High School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/5dc0352e-b3fc-486d-84a6-fd38764cfa8c"
   ],
@@ -1821,7 +1821,7 @@
    "hs",
    "Basketball · Boys JV",
    "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
+   "Oak Grove High School (Middle School Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/6da2a296-2417-4f5e-8edf-6910e39cc64b"
   ],
