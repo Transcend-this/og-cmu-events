@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T04:44:26.854Z",
- "through": "2027-01-29",
+ "generated": "2026-12-16T19:55:02.416Z",
+ "through": "2027-01-30",
  "sources": {
   "og": {
    "ok": true,
-   "count": 181
+   "count": 180
   },
   "cmu": {
    "ok": true,
@@ -14,92 +14,8 @@
  },
  "events": [
   [
-   "2026-12-15",
-   "14:40",
-   "Scholar Bowl Practice",
-   "academic",
-   "hs",
-   "Scholar Bowl",
-   "",
-   "High School Media Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/88ce259e-ed39-45f7-9167-d2acbcd8aa4a"
-  ],
-  [
-   "2026-12-15",
-   "15:00",
-   "Special Olympics Basketball Practice",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a27ab4ca-e4bd-4e11-8b6f-4dc695032df3"
-  ],
-  [
-   "2026-12-15",
-   "16:30",
-   "vs Van Horn High School",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5d7ee22e-ec1b-4d95-be6f-4e389cd369b1"
-  ],
-  [
-   "2026-12-15",
-   "17:30",
-   "at Van Horn High School",
-   "sports",
-   "hs",
-   "Basketball · Girls JV",
-   "A",
-   "Van Horn High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/ef370d98-61c0-47b6-89a5-79ddcfa5a672"
-  ],
-  [
-   "2026-12-15",
-   "17:30",
-   "vs Van Horn High School",
-   "sports",
-   "hs",
-   "Basketball · Boys JV",
-   "H",
-   "Oak Grove High School (High School Auxiliary Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/117c1a6f-36cb-4227-aee6-ff53d3c41b9c"
-  ],
-  [
-   "2026-12-15",
-   "19:00",
-   "at Van Horn High School",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Van Horn High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/23b9437e-6626-478c-881e-3069c3cc7442"
-  ],
-  [
-   "2026-12-15",
-   "19:00",
-   "vs Van Horn HS (Little Cheer Clinic Performance)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/04fff86d-9adf-4aed-99f0-5edb777bed14"
-  ],
-  [
    "2026-12-16",
-   "17:00",
+   "16:30",
    "at Smith Cotton High School (tournament)",
    "sports",
    "ms",
@@ -111,7 +27,7 @@
   ],
   [
    "2026-12-16",
-   "17:00",
+   "16:30",
    "at Smith Cotton High School (tournament)",
    "sports",
    "ms",
@@ -2184,6 +2100,78 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/95cbb78d-5b14-496d-92e5-9aa680c073cf"
+  ],
+  [
+   "2027-01-30",
+   "06:00",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "Middle School Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/61abb15a-fca1-46b4-890a-17e44cbfd735"
+  ],
+  [
+   "2027-01-30",
+   "10:00",
+   "vs Panther Classic Boys",
+   "sports",
+   "hs",
+   "Wrestling · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/103161f9-beb7-467b-91c8-8121fa5dca87"
+  ],
+  [
+   "2027-01-30",
+   "10:00",
+   "vs Panther Classic Boys",
+   "sports",
+   "hs",
+   "Wrestling · Boys JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/3f37d2e9-becb-4a22-9435-c3c1813c10c1"
+  ],
+  [
+   "2027-01-30",
+   "all",
+   "Winter Guard MCCGA @ Belton HS",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "Belton HS",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/27a48b5e-4d0b-4815-b5cf-0d7989c95c23"
+  ],
+  [
+   "2027-01-30",
+   "all",
+   "Speech & Debate Varsity @ Winnetonka HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8b7268d4-9e03-4cea-8d90-ad2d3ec184bf"
+  ],
+  [
+   "2027-01-30",
+   "all",
+   "Speech & Debate Novice @ Park Hill HS",
+   "academic",
+   "hs",
+   "Speech and Debate",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7f988f33-7da7-488d-907f-fbc99b3353ef"
   ],
   [
    "2027-02-15",
