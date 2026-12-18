@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T16:30:35.722Z",
- "through": "2027-01-30",
+ "generated": "2026-12-18T16:13:54.444Z",
+ "through": "2027-02-01",
  "sources": {
   "og": {
    "ok": true,
-   "count": 175
+   "count": 170
   },
   "cmu": {
    "ok": true,
@@ -13,114 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-17",
-   "14:00",
-   "5th Grade Quarter Celebration",
-   "school",
-   "other",
-   "Elementary",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/affd60b3-7302-46b3-8b4e-c66d7cdbd9fd"
-  ],
-  [
-   "2026-12-17",
-   "14:40",
-   "Scholar Bowl Practice",
-   "academic",
-   "hs",
-   "Scholar Bowl",
-   "",
-   "High School Media Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c02110e3-463f-42c9-9abf-b26c235a8a4d"
-  ],
-  [
-   "2026-12-17",
-   "15:00",
-   "Special Olympics Basketball Practice",
-   "sports",
-   "other",
-   "Special Olympics",
-   "",
-   "Elementary Cafeteria",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/f73faa2a-8eaa-4838-8cb1-68596a81edeb"
-  ],
-  [
-   "2026-12-17",
-   "16:30",
-   "vs Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Boys C team",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2bdb0ed5-8ae3-4680-bc01-7a717517bdf7"
-  ],
-  [
-   "2026-12-17",
-   "17:30",
-   "vs Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Boys JV",
-   "H",
-   "Oak Grove High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9ca3b99b-e1be-4dad-bf9c-6c42e7f43ab9"
-  ],
-  [
-   "2026-12-17",
-   "18:00",
-   "at Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Girls JV",
-   "A",
-   "Boonville High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/826870be-0138-4ce9-9119-041083b89fc2"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "Pep Band Performs",
-   "arts",
-   "hs",
-   "Band",
-   "",
-   "High School Main Gym",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6878f273-70d1-46a6-80ea-2b11e0e7a002"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "at Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Girls varsity",
-   "A",
-   "Boonville High School (High School Auxiliary Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/7ea0626f-b9dd-4036-b496-90bf2942a124"
-  ],
-  [
-   "2026-12-17",
-   "19:00",
-   "vs Boonville High School",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "H",
-   "Oak Grove High School (High School Main Gym)",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/00461f54-f960-4c38-95fd-7df732d2e992"
-  ],
   [
    "2026-12-18",
    "11:30",
@@ -2112,6 +2004,54 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/7f988f33-7da7-488d-907f-fbc99b3353ef"
+  ],
+  [
+   "2027-02-01",
+   "15:00",
+   "Elementary Assembly",
+   "school",
+   "other",
+   "Elementary",
+   "",
+   "Elementary Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/5eea24b4-aecb-426d-8759-49272bc5623b"
+  ],
+  [
+   "2027-02-01",
+   "17:30",
+   "vs Pembroke Hill School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/378837e7-5019-444f-838a-04d72b087d3e"
+  ],
+  [
+   "2027-02-01",
+   "19:00",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/cb5980d8-1d00-46d1-95f7-eafdf503eacd"
+  ],
+  [
+   "2027-02-01",
+   "19:00",
+   "vs Pembroke Hill School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/eac622d7-5472-4763-a3a8-d5ce4cca3eee"
   ],
   [
    "2027-02-15",
