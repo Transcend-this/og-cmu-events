@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-18T16:13:54.444Z",
- "through": "2027-02-01",
+ "generated": "2026-12-19T15:27:43.890Z",
+ "through": "2027-02-02",
  "sources": {
   "og": {
    "ok": true,
-   "count": 170
+   "count": 172
   },
   "cmu": {
    "ok": true,
@@ -13,42 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-18",
-   "11:30",
-   "at Battle of Katy Trails (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Mathewson Exhibition Center",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8a3dae33-f822-4b84-9dee-c7a68dc32d03"
-  ],
-  [
-   "2026-12-18",
-   "",
-   "at Lee's Summit Tournament (tournament)",
-   "sports",
-   "hs",
-   "Wrestling · Boys varsity",
-   "A",
-   "Lee's Summit High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d9dd7868-64e2-4f79-83b5-a1c938044643"
-  ],
-  [
-   "2026-12-18",
-   "all",
-   "Early Release (End of 1st Semester)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/81e98717-cec7-4b73-bff7-7c6f75837677"
-  ],
   [
    "2026-12-19",
    "09:30",
@@ -2052,6 +2016,66 @@
    "Oak Grove High School (High School Main Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/eac622d7-5472-4763-a3a8-d5ce4cca3eee"
+  ],
+  [
+   "2027-02-02",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c4d8b39d-8f35-42de-b48d-e4a1aa1e2728"
+  ],
+  [
+   "2027-02-02",
+   "16:30",
+   "at Marshall Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "A",
+   "Marshall Senior High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/67531532-2380-4b52-8194-c8c2d625fca9"
+  ],
+  [
+   "2027-02-02",
+   "17:30",
+   "at Marshall Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "A",
+   "Marshall Senior High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/a304b0eb-3541-4f35-aea5-17c1c1f3f5c7"
+  ],
+  [
+   "2027-02-02",
+   "19:00",
+   "at Marshall Senior High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "A",
+   "Marshall Senior High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/d8a6b02a-bf79-40af-a95e-92a2c1e7988d"
+  ],
+  [
+   "2027-02-02",
+   "all",
+   "Independence Primary/Bond Election",
+   "school",
+   "other",
+   "District",
+   "",
+   "Performing Arts Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/05261640-198b-49f3-a788-9fb4545dd7ef"
   ],
   [
    "2027-02-15",
