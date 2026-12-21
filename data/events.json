@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T15:40:58.834Z",
- "through": "2027-02-03",
+ "generated": "2026-12-21T19:48:43.589Z",
+ "through": "2027-02-04",
  "sources": {
   "og": {
    "ok": true,
-   "count": 171
+   "count": 176
   },
   "cmu": {
    "ok": true,
@@ -2064,6 +2064,66 @@
    "Performing Arts Center",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/10042795-f291-4275-bd31-cff2ade1e440"
+  ],
+  [
+   "2027-02-04",
+   "06:30",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2b6e5659-cb04-4907-9d9e-1a6cb27dd456"
+  ],
+  [
+   "2027-02-04",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/2010da71-48a1-4815-9eac-59e291b4a7ca"
+  ],
+  [
+   "2027-02-04",
+   "17:30",
+   "vs Butler High",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/28cf7129-2172-4eef-b270-ad93ff0562f9"
+  ],
+  [
+   "2027-02-04",
+   "19:00",
+   "Pep Band Performs (Senior Night)",
+   "arts",
+   "hs",
+   "Band",
+   "",
+   "High School Main Gym",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/6d811e68-c1ee-4863-b760-e86961e2db94"
+  ],
+  [
+   "2027-02-04",
+   "19:00",
+   "vs Butler High",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/dc1abd3a-de5f-4d39-ab29-e2af69a4bdd2"
   ],
   [
    "2027-02-15",
