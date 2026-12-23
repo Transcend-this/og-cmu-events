@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T17:32:23.835Z",
- "through": "2027-02-05",
+ "generated": "2026-12-23T17:14:38.243Z",
+ "through": "2027-02-06",
  "sources": {
   "og": {
    "ok": true,
@@ -13,30 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-22",
-   "09:30",
-   "at Staley High School (invitational)",
-   "sports",
-   "hs",
-   "Wrestling · Girls varsity",
-   "A",
-   "Staley High School",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8c87db6f-4033-42fe-8220-8cbd1d9e5151"
-  ],
-  [
-   "2026-12-22",
-   "all",
-   "No School (Winter Break)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b6d05586-7172-477a-8aad-f939c011bc88"
-  ],
   [
    "2026-12-23",
    "all",
@@ -2112,6 +2088,30 @@
    "Knob Noster High School (High School Main Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/821ce52f-1546-414d-a3a7-6d47eb5da685"
+  ],
+  [
+   "2027-02-06",
+   "",
+   "at District Tournament (state tournament)",
+   "school",
+   "other",
+   "Wrestling · Girls varsity",
+   "A",
+   "Knob Noster High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/9495feca-0267-4d7b-aa14-48ee760f4bf8"
+  ],
+  [
+   "2027-02-06",
+   "all",
+   "Smith-Cotton Show Choir Competition",
+   "arts",
+   "hs",
+   "Choir · High school",
+   "",
+   "Smith-Cotton High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/1ae5d9be-79ad-40a2-a954-db28233f2bd6"
   ],
   [
    "2027-02-15",
