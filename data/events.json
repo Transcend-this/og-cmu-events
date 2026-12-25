@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T17:14:58.069Z",
- "through": "2027-02-06",
+ "generated": "2026-12-25T17:14:05.322Z",
+ "through": "2027-02-08",
  "sources": {
   "og": {
    "ok": true,
@@ -13,18 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-24",
-   "all",
-   "No School (Winter Break)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/02136de5-e2a7-4068-b58f-16e668fcfe38"
-  ],
   [
    "2026-12-25",
    "all",
@@ -2100,6 +2088,18 @@
    "Smith-Cotton High School",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/1ae5d9be-79ad-40a2-a954-db28233f2bd6"
+  ],
+  [
+   "2027-02-08",
+   "19:00",
+   "Winter Guard Practice",
+   "arts",
+   "hs",
+   "Color guard",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/af759ec9-b055-48e9-a528-69e103795b9f"
   ],
   [
    "2027-02-15",
