@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-28T20:48:25.189Z",
- "through": "2027-02-11",
+ "generated": "2026-12-29T17:57:17.293Z",
+ "through": "2027-02-12",
  "sources": {
   "og": {
    "ok": true,
-   "count": 187
+   "count": 192
   },
   "cmu": {
    "ok": true,
@@ -13,30 +13,6 @@
   }
  },
  "events": [
-  [
-   "2026-12-28",
-   "",
-   "at Mexico High School (tournament)",
-   "sports",
-   "hs",
-   "Basketball · Boys varsity",
-   "A",
-   "Rolla Sr. High",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/12043f72-ad4b-41a6-94d2-ea722eaa55da"
-  ],
-  [
-   "2026-12-28",
-   "all",
-   "No School (Winter Break)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/42b997bd-4c58-4c6a-bc7e-1e7b744058a4"
-  ],
   [
    "2026-12-29",
    "",
@@ -2256,6 +2232,90 @@
    "Oak Grove High School (High School Main Gym)",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/2618386b-de76-475b-9ba2-e5468bb0a687"
+  ],
+  [
+   "2027-02-12",
+   "16:30",
+   "vs Excelsior Springs High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e538569b-252d-4e54-8d9c-8fcea0f8e283"
+  ],
+  [
+   "2027-02-12",
+   "16:30",
+   "vs Excelsior Springs High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "H",
+   "Oak Grove High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/c590a5d8-c85c-4de2-9523-0af87b3ccd95"
+  ],
+  [
+   "2027-02-12",
+   "17:30",
+   "vs Excelsior Springs High School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/cdd01b0e-45da-4328-bd28-d40e9ecfe4c8"
+  ],
+  [
+   "2027-02-12",
+   "17:30",
+   "vs Excelsior Springs High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "H",
+   "Oak Grove High School (High School Auxiliary Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/b6cad42a-b077-46f8-a489-04cbb185a77c"
+  ],
+  [
+   "2027-02-12",
+   "19:00",
+   "vs Excelsior Springs High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/48937850-120d-417c-9b38-3c096cdddc1f"
+  ],
+  [
+   "2027-02-12",
+   "",
+   "at Boys District Wrestling (state tournament)",
+   "school",
+   "other",
+   "Wrestling · Boys varsity",
+   "A",
+   "Excelsior Springs High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/cfc09e30-925d-42db-9f3f-357db4e41195"
+  ],
+  [
+   "2027-02-12",
+   "all",
+   "Early Release (Staff Development)",
+   "school",
+   "other",
+   "District",
+   "",
+   "",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8a367250-ea07-41a4-afb3-2f16c584e22c"
   ],
   [
    "2027-02-15",
