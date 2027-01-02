@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T18:10:59.704Z",
- "through": "2027-02-15",
+ "generated": "2027-01-02T16:54:46.974Z",
+ "through": "2027-02-16",
  "sources": {
   "og": {
    "ok": true,
-   "count": 190
+   "count": 196
   },
   "cmu": {
    "ok": true,
@@ -13,18 +13,6 @@
   }
  },
  "events": [
-  [
-   "2027-01-01",
-   "all",
-   "No School (Winter Break)",
-   "school",
-   "other",
-   "District",
-   "",
-   "",
-   "og",
-   "https://websites.eventlink.com/s/oak-grove-high-school/Event/74186e0b-13c5-4786-a4cc-96c39d848d3c"
-  ],
   [
    "2027-01-02",
    "09:00",
@@ -2304,6 +2292,90 @@
    "",
    "og",
    "https://websites.eventlink.com/s/oak-grove-high-school/Event/4b628518-fb8a-4ea0-9cc5-f597cc333420"
+  ],
+  [
+   "2027-02-16",
+   "14:40",
+   "Scholar Bowl Practice",
+   "academic",
+   "hs",
+   "Scholar Bowl",
+   "",
+   "High School Media Center",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e3441124-9863-4e08-b571-b98bec9b8bfa"
+  ],
+  [
+   "2027-02-16",
+   "15:00",
+   "Special Olympics Basketball Practice",
+   "sports",
+   "other",
+   "Special Olympics",
+   "",
+   "Elementary Cafeteria",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/da20e683-6084-4081-a43b-59529d93cc48"
+  ],
+  [
+   "2027-02-16",
+   "16:30",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Boys C team",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/4de0ecbc-4482-44c5-88c3-76a35a057298"
+  ],
+  [
+   "2027-02-16",
+   "17:30",
+   "at St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Girls JV",
+   "A",
+   "St. Michael the Archangel Catholic High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/79d60d42-b602-4e20-baef-2aff6c87a62a"
+  ],
+  [
+   "2027-02-16",
+   "17:30",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Boys JV",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8b3421da-2b74-4c43-8b73-623c71d96ce8"
+  ],
+  [
+   "2027-02-16",
+   "19:00",
+   "at St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Girls varsity",
+   "A",
+   "St. Michael the Archangel Catholic High School",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/8a9f6122-aac9-42b4-96fa-cc06f3ef0c44"
+  ],
+  [
+   "2027-02-16",
+   "19:00",
+   "vs St. Michael the Archangel Catholic High School",
+   "sports",
+   "hs",
+   "Basketball · Boys varsity",
+   "H",
+   "Oak Grove High School (High School Main Gym)",
+   "og",
+   "https://websites.eventlink.com/s/oak-grove-high-school/Event/e911bf94-eb99-4bd0-af5a-6f4c7fb5e1e2"
   ],
   [
    "2027-03-06",
